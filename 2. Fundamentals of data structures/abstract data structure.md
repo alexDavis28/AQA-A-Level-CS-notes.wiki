@@ -4,4 +4,8 @@ Don't exist in their own right, rather use other [[data structure]]s to form new
 Examples:
 - [[queue]]
 - [[stack]]
-- 
+- [[tree]]
+- [[hash table]]
+- [[graph]]
+- [[dictionary]]
+- [[vector]]

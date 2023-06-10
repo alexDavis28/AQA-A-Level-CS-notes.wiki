@@ -1,4 +1,4 @@
-Number systems are different ways of expresesing numbers
+Number systems are different ways of expressing numbers
 See:
  - [[Natural Numbers]]
  - [[Integers]]

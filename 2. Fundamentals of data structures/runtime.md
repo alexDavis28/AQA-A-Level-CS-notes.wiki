@@ -1,0 +1,1 @@
+Process that take place whilst a program is running

@@ -1,15 +1,15 @@
-[[[abstract data structures]] based on an [[array]]
+[[abstract data structure]] based on an [[array]]
 Follows FIFO
 	First in first out
 
 First item added is the first one to be removed, functions like a real queue
 
-#### uses
-- keyboard buffer
+#### Uses
+- Keyboard buffer
 	- Order of keystrokes
 - [[breadth-first traversal]]
 
-#### operations
+#### Operations
 - Enqueue
 	- Adding a value at the end
 - Dequeue
@@ -17,7 +17,7 @@ First item added is the first one to be removed, functions like a real queue
 - IsEmpty
 - IsFull
 
-#### implementations
+#### Implementations
 - [[linear queue]]
 - [[circular queue]]
 - [[priority queue]]

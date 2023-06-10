@@ -1,0 +1,187 @@
+{
+  "main": {
+    "id": "d03fc6745212f0a1",
+    "type": "split",
+    "children": [
+      {
+        "id": "5b448cd7434f80cd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7099a7ca2d438742",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Course Details/1. Fundamentals of Programming.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7b95e357fb4b80c6",
+    "type": "split",
+    "children": [
+      {
+        "id": "c8b71599a2d93977",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa74ba3c08db46d9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "cb5811a3a3fc4d42",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "bdb22cf2b4372e63",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "669095d1ec75932c",
+    "type": "split",
+    "children": [
+      {
+        "id": "2cb3a4db1556df00",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ce4f971d3552ef94",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Course Details/1. Fundamentals of Programming.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "ba17d722fecd76a7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Course Details/1. Fundamentals of Programming.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "ad3e737109471b67",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "bf9034fea076977d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Course Details/1. Fundamentals of Programming.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "7099a7ca2d438742",
+  "lastOpenFiles": [
+    "1. Fundamentals of Programming/Programming/Programming.md",
+    "1. Fundamentals of Programming/Programming paradigms/UML - class diagrams.md",
+    "1. Fundamentals of Programming/Programming paradigms/Composition.md",
+    "1. Fundamentals of Programming/Programming paradigms/Association.md",
+    "Course Details/1. Fundamentals of Programming.md",
+    "2. Fundamentals of data structures/design time.md",
+    "2. Fundamentals of data structures/runtime.md",
+    "2. Fundamentals of data structures/static vs dynamic data structures.md",
+    "Course Details/2. Fundamentals of data structures.md",
+    "Course Details/4. Theory of Computation.md",
+    "Course Details/3. Fundamentals of Algorithms.md",
+    "2. Fundamentals of data structures/abstract data structure.md",
+    "2. Fundamentals of data structures/data structure.md",
+    "2. Fundamentals of data structures/adjacency list.png",
+    "2. Fundamentals of data structures/adjacency list.md",
+    "2. Fundamentals of data structures/scalar multiplication.png",
+    "2. Fundamentals of data structures/convex combination example.png",
+    "2. Fundamentals of data structures/dot product.png",
+    "2. Fundamentals of data structures/vector.md",
+    "2. Fundamentals of data structures/vector addition.png",
+    "2. Fundamentals of data structures/vector representation.png",
+    "2. Fundamentals of data structures/hash table.md",
+    "2. Fundamentals of data structures/hashing algorithm.md",
+    "5. Fundamentals of Data Representation/Number Systems/Sets.md",
+    "5. Fundamentals of Data Representation/Number Systems/Integers.md",
+    "5. Fundamentals of Data Representation/Number Systems/Number Systems.md",
+    "2. Fundamentals of data structures/dictionary.md",
+    "2. Fundamentals of data structures/weighted matrix.png",
+    "2. Fundamentals of data structures/linked list.md",
+    "7. Fundamentals of Computer Organisation and Architecture/FDE cycle.md",
+    "9. Fundamentals of Communication and Networking/The Internet/digital signature.md",
+    "hash.md",
+    "Course Details/9. Fundamentals of Communication and Networking.md",
+    "2. Fundamentals of data structures/weighted adjacency list.png",
+    "2. Fundamentals of data structures/unweighted matrix.png",
+    "2. Fundamentals of data structures/file diagram.png"
+  ]
+}

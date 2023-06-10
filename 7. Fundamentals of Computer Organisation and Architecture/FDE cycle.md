@@ -6,7 +6,7 @@ Next instruction is retrieved from the [[main memory]]
 2. The contents of the [[memory address register]] are coped to the [[main memory]] by the [[address bus]]
 3. The instruction is sent from the [[main memory]] to the [[memory buffer register]] by the [[data bus]]
 4. [[program counter]] is incremented by one
-5. Contents of the [[memory buffer register]] are coped to the[[current instruction register]]
+5. Contents of the [[memory buffer register]] are coped to the [[current instruction register]]
 
 #### Decode
 The fetched instruction is decoded

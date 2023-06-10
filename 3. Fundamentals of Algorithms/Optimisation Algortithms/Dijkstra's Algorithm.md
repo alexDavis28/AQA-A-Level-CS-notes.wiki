@@ -19,4 +19,6 @@ Similar to [[breadth-first traversal]] but uses a [[priority queue]]
 	2. Examine each of current node neighbours
 		1. Update distance in unvisited list if distance to neighbour from source via current node is less than current known distance
 			1. Anything is less than infinity
-		2. 
+			2. And set previous node for neighbour to current node
+	3. Place current node onto visited list and remove from unvisited list
+5. Repeat 4 Until target node found or until no unvisited nodes

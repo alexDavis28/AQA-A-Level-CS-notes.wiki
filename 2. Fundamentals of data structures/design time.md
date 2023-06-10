@@ -1,0 +1,1 @@
+Processes that take place during the development of a program - so values that are hardcoded

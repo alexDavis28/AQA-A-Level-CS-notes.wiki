@@ -1,1 +1,1 @@
-A rooted, ordered [[tree]] where each node has between 0 and 2 children
+A ordered, [[rooted tree]] where each node has between 0 and 2 children

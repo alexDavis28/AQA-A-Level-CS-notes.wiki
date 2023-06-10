@@ -1,0 +1,1 @@
+A [[graph]] where edges are assigned a value that represents something to do with the relation - often cost or distance
