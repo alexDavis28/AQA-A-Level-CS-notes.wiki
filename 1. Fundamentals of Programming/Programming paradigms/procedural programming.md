@@ -1,5 +1,5 @@
 Programs written as sequences of instructions executed in the order they appear
-Uses [[subroutine]]
+Uses [[subroutine]]s
 Data is stored by [[variables]] and [[constants]]
 
 #### Structured approach
@@ -12,7 +12,7 @@ Uses four [[programming concepts]]
 Programs are designed from top down
 	Decomposed into smaller problems that can be solved in a block of code
 
-Makes maintaing code easier and testing easier as modules can be tested seperately
-Work can be also be split between a team of devs
+Makes maintain code easier and testing easier as modules can be tested separately
+Work can be also be split between a team of developers
 
-see: [[hierachy charts]]
+Structure of a structured program is show in a [[hierarchy chart]]

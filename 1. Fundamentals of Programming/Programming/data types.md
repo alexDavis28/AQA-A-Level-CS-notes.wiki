@@ -15,3 +15,5 @@ Pointer/reference | An address in [[main memory]]
 Records | A collection of fields each with a different data type
 [[array]] | A finite indexed collection of related elements each of which has the same data type
 
+
+User-defined data types allow programmers to create memory-efficient ways of sotring data

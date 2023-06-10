@@ -4,7 +4,7 @@ Signals sent to  the [[CPU]] by another part of the computer to request its atte
 
 Software interrupts are used for errors:
 - division by zero
-- [[stack overflows]]
+- [[stack overflow]]
 
 Detected as a change in the [[status register]] during the [[FDE cycle]]
 

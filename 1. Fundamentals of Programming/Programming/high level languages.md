@@ -1,0 +1,1 @@
+Programming languages that are closer to human language - reflect everyday language

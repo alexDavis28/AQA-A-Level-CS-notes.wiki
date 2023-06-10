@@ -13,13 +13,48 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Course Details/1. Fundamentals of Programming.md",
+                "file": "1. Fundamentals of Programming/Programming/string handling.md",
                 "mode": "source",
                 "source": false
               }
             }
+          },
+          {
+            "id": "4dd20e9b3315ab22",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1. Fundamentals of Programming/Programming/arithmetic operations.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "0dd32485ae27a8ce",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1. Fundamentals of Programming/Programming/relational operations.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "ee9eb7dc3513a44e",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png"
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -85,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Course Details/1. Fundamentals of Programming.md",
+                "file": "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +137,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Course Details/1. Fundamentals of Programming.md",
+                "file": "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Course Details/1. Fundamentals of Programming.md"
+                "file": "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png"
               }
             }
           }
@@ -145,43 +180,42 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "7099a7ca2d438742",
+  "active": "fa74ba3c08db46d9",
   "lastOpenFiles": [
-    "1. Fundamentals of Programming/Programming/Programming.md",
-    "1. Fundamentals of Programming/Programming paradigms/UML - class diagrams.md",
+    "1. Fundamentals of Programming/Programming paradigms/inheritance diagrams.md",
+    "1. Fundamentals of Programming/Programming paradigms/class diagrams.md",
+    "1. Fundamentals of Programming/Programming paradigms/UML diagram.png",
+    "1. Fundamentals of Programming/Programming paradigms/UML - association diagrams.md",
     "1. Fundamentals of Programming/Programming paradigms/Composition.md",
     "1. Fundamentals of Programming/Programming paradigms/Association.md",
+    "1. Fundamentals of Programming/Programming paradigms/Aggregation.md",
+    "1. Fundamentals of Programming/Programming paradigms/Inheritance.md",
+    "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
+    "1. Fundamentals of Programming/Programming paradigms/Programming paradigms.md",
+    "1. Fundamentals of Programming/Programming paradigms/procedural programming.md",
+    "1. Fundamentals of Programming/Programming paradigms/object-oriented programming.md",
+    "1. Fundamentals of Programming/Programming paradigms/Polymorphism.md",
+    "1. Fundamentals of Programming/Programming paradigms/Overriding.md",
+    "1. Fundamentals of Programming/Programming paradigms/objects.md",
+    "1. Fundamentals of Programming/Programming paradigms/Encapsulation.md",
+    "1. Fundamentals of Programming/Programming paradigms/class.md",
+    "1. Fundamentals of Programming/Programming paradigms/Assosciation diagram.png",
+    "1. Fundamentals of Programming/Programming paradigms/access levels.md",
+    "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.md",
+    "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.png",
     "Course Details/1. Fundamentals of Programming.md",
-    "2. Fundamentals of data structures/design time.md",
-    "2. Fundamentals of data structures/runtime.md",
-    "2. Fundamentals of data structures/static vs dynamic data structures.md",
-    "Course Details/2. Fundamentals of data structures.md",
-    "Course Details/4. Theory of Computation.md",
     "Course Details/3. Fundamentals of Algorithms.md",
-    "2. Fundamentals of data structures/abstract data structure.md",
-    "2. Fundamentals of data structures/data structure.md",
+    "Course Details/2. Fundamentals of data structures.md",
+    "7. Fundamentals of Computer Organisation and Architecture/main memory.md",
+    "RAM.md",
+    "1. Fundamentals of Programming/Programming/data type.md",
+    "1. Fundamentals of Programming/Programming/arguments.md",
+    "1. Fundamentals of Programming/Programming/iteration.md",
+    "1. Fundamentals of Programming/Programming/relational operations.png",
+    "1. Fundamentals of Programming/Programming/string operations.png",
+    "1. Fundamentals of Programming/Programming/arithmetic operations.png",
     "2. Fundamentals of data structures/adjacency list.png",
-    "2. Fundamentals of data structures/adjacency list.md",
     "2. Fundamentals of data structures/scalar multiplication.png",
-    "2. Fundamentals of data structures/convex combination example.png",
-    "2. Fundamentals of data structures/dot product.png",
-    "2. Fundamentals of data structures/vector.md",
-    "2. Fundamentals of data structures/vector addition.png",
-    "2. Fundamentals of data structures/vector representation.png",
-    "2. Fundamentals of data structures/hash table.md",
-    "2. Fundamentals of data structures/hashing algorithm.md",
-    "5. Fundamentals of Data Representation/Number Systems/Sets.md",
-    "5. Fundamentals of Data Representation/Number Systems/Integers.md",
-    "5. Fundamentals of Data Representation/Number Systems/Number Systems.md",
-    "2. Fundamentals of data structures/dictionary.md",
-    "2. Fundamentals of data structures/weighted matrix.png",
-    "2. Fundamentals of data structures/linked list.md",
-    "7. Fundamentals of Computer Organisation and Architecture/FDE cycle.md",
-    "9. Fundamentals of Communication and Networking/The Internet/digital signature.md",
-    "hash.md",
-    "Course Details/9. Fundamentals of Communication and Networking.md",
-    "2. Fundamentals of data structures/weighted adjacency list.png",
-    "2. Fundamentals of data structures/unweighted matrix.png",
-    "2. Fundamentals of data structures/file diagram.png"
+    "2. Fundamentals of data structures/convex combination example.png"
   ]
 }

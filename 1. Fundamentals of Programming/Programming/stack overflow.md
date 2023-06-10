@@ -1,0 +1,1 @@
+When the [[pointer]] of a [[stack]] exceeds the amount of memory allocated to a stack - causes an error

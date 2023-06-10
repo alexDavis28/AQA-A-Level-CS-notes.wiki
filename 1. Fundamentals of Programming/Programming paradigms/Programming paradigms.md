@@ -1,3 +1,3 @@
 - [[procedural programming]]
 - [[object-oriented programming]]
-- 
+- [[class diagrams]]

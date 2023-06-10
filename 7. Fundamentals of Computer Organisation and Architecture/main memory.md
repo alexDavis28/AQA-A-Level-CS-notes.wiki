@@ -1,4 +1,4 @@
-Used to store program instructiosn and frequently used data.
-Faster than [[seconday storage]]
+Used to store program instructions and frequently used data.
+Faster than [[secondary storage]]
 Consists of [[RAM]] and [[Rom]]
 

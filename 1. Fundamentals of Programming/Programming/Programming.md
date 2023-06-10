@@ -2,6 +2,7 @@
 - [[programming concepts]]
 - [[arithmetic operations]]
 - [[boolean operations]]
+- [[relational operations]]
 - [[variables]]
 - [[string handling]]
 - [[random number generation]]

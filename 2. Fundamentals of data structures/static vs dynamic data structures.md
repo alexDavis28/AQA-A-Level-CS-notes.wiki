@@ -8,7 +8,7 @@
 - Disadvantages
 	- Not possible to increase size
 		- If full, can only add data by deleting data
-		- Or experience [[stack overflows]] error
+		- Or experience [[stack overflow]] error
 	- Have to be oversized which wastes memory
 
 ## Dynamic structures
