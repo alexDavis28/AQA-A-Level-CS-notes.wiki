@@ -1,4 +1,3 @@
-- [[Course]]
 - [[1.-Fundamentals-of-Programming]]
 - [[2.-Fundamentals of data structures]]
 - [[3.-Fundamentals of Algorithms]]
