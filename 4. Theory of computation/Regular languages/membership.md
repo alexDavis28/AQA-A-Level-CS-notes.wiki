@@ -1,0 +1,1 @@
+If an item is in a set 3 ∈ R

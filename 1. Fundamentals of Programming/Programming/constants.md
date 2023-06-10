@@ -1,0 +1,1 @@
+Like [[variables]] but can't change value during program execution

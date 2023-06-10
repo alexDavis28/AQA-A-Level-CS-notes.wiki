@@ -1,0 +1,1 @@
+Combining procedures to form a lager system - used to form a [[abstract data structure]]  for smaller and simpler data types

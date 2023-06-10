@@ -1,0 +1,1 @@
+Pieces of data on which the operation described by the [[opcode]] is performed

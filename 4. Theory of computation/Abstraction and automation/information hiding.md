@@ -1,0 +1,1 @@
+hiding details of an object that do not contribute to its essential characteristics

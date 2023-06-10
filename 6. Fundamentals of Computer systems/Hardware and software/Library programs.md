@@ -1,0 +1,1 @@
+Contain functions used by programs, Used by programmers to add extra functionality to programming languages.

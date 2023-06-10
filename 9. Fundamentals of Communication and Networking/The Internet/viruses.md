@@ -1,0 +1,1 @@
+Malware that exists with a host file and is dormant until the file is opened or run

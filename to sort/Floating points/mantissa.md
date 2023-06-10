@@ -1,0 +1,1 @@
+The mantissa represents a value with a binary point between the two most significant bits

@@ -1,0 +1,1 @@
+Occurs when a number is too large to be represented with the available bits

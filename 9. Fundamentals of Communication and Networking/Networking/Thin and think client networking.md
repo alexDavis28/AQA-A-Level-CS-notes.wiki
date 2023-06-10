@@ -1,0 +1,1 @@
+Networks can be configured as a [[thin-client network]] or as a [[thick-client network]]

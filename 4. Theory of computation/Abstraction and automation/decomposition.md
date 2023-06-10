@@ -1,0 +1,1 @@
+Dividing a problem into a series of smaller sub-problems

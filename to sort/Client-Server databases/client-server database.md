@@ -1,0 +1,48 @@
+TODO chapter 12 book 2
+
+- has a [[database management system]] 
+- Multiple users can access the database
+	[[concurrent access]]
+- Uses transactions
+	- [[transactions]]
+- COMMIT operation
+	- Any change pending of a transaction is made permanent
+- ROLLBACK operations
+	- Temporal changes not commited as undone
+- [[properties of transactions]] - ACID
+- Lost updates and inconsistency
+	- Access to same data over interval
+	- Update is lost if
+		- two transactions access same database items at same time
+		- operatations interleave in such a way that make the value of the item inconsistent
+	- Prevented with:
+		- record locks
+		- serialisation
+		- timestamps
+- Violations in concurrent access
+	- dirty read
+		- transaction can read uncommitted data
+	- non-repeatable read
+		- same query in same transaction yields different results
+	- phantom read
+		- transaction executes same query more than once and the second time includes rows not visibile the first time
+- Serialisation
+	- Serailising access to a data item to prevent and detect lost updates
+	- Transactions attempting to alter data currenty in use are aborted
+	- Schedule of n transaction is serializable if it is equivlant to some serial schedule of the same transactions
+	- Can specify level of isolation for transaction
+		- ![[Isolation.png]]
+	- ![[serialisation diagram.png]]
+	- Record locking
+		- Locking acess to a record whilst it is being update
+		- other transactions are blocked - exclusive access
+	- timestamp ordering
+		- Each transaction is given a timestamp (Start time)
+			- unique identifier created by DB server indicating relative tstarting time of a transaction
+		- check if an item has been modified since transaction started - if so abort
+	- Commitment ordering
+		- Can be used in distributed DBS
+			- ie: mobile device client server systems
+		- Where transactions are created locally before being sent to server for execution
+		- Transactions are scheduled at server so they are committed in an order that avoids concurrency conflict
+	- 

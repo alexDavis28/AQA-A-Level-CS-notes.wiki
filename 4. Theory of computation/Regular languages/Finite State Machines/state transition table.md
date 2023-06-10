@@ -1,0 +1,1 @@
+![[state transiton table.png]]

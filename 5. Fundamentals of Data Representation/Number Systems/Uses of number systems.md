@@ -1,0 +1,6 @@
+- [[Natural Numbers]]
+	- Counting
+- [[Real Numbers]] 
+	- Measuring quantities
+- [[Ordinal Numbers]]
+	- Specifying the position of objects

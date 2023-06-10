@@ -1,0 +1,1 @@
+Holds data from a memory location that has been read or is to be stored

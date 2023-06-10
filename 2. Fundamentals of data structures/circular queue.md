@@ -1,0 +1,1 @@
+Like a [[linear queue]] but when the rear pointer reaches the end it jumps to the left hand side of the queue

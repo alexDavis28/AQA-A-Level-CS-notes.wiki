@@ -1,0 +1,1 @@
+unlike [[procedural abstraction]], disregards details of a method and results in just a function

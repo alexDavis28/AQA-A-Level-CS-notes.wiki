@@ -1,0 +1,8 @@
+	- **A**tomic
+		- Transactions are "all or nothing" - if part of the transaction fails then the entire transaction fails and no changes are committed
+	- **C**onsitency
+		- Any transaction will bring the database from one valid state to another
+	- **I**solation
+		- Concurrent execytuib if transactions results in a system state that would be obtained if transactions were executed serially
+	- **D**urability
+		- Once a transaction has been committed it remains so - even in event of power loss or crash

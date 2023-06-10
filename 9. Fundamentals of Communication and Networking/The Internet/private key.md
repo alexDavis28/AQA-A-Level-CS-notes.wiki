@@ -1,0 +1,1 @@
+An encryption key only accessible by its owner

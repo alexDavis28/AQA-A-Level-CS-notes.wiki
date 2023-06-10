@@ -1,0 +1,1 @@
+Stores the memory address of a memory location that is to be read from or written to

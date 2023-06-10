@@ -1,0 +1,3 @@
+ - [[Natural Numbers]] - ℕ
+ - [[Integers]] - ℤ
+ - [[Rational Numbers]] - ℚ

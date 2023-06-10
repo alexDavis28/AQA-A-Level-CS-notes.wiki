@@ -1,0 +1,1 @@
+removing detail from a problem until it is represented in a way that is solvable - simplified problem is often similar to a solved problem

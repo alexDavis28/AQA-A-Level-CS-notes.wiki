@@ -1,0 +1,1 @@
+A particular pattern of [[bits]] represented by a signal

@@ -1,0 +1,1 @@
+![[state transition diagram.png]]

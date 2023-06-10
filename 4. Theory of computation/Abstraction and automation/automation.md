@@ -1,0 +1,1 @@
+putting abstractions of models into action to solve problems by creating algorithms that are implemented in code

@@ -1,0 +1,1 @@
+Perform the logical AND of the two values

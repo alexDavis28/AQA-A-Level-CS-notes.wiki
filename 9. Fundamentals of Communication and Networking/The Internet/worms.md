@@ -1,0 +1,1 @@
+Software that can self-replicate between computers or by users downloading and running a malicious file
