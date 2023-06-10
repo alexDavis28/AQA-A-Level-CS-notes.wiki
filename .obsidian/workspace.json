@@ -47,9 +47,11 @@
             "id": "ee9eb7dc3513a44e",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png"
+                "file": "1. Fundamentals of Programming/Programming/Programming.md",
+                "mode": "source",
+                "source": false
               }
             }
           }
@@ -120,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
+                "file": "1. Fundamentals of Programming/Programming/Programming.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -137,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
+                "file": "1. Fundamentals of Programming/Programming/Programming.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -160,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png"
+                "file": "1. Fundamentals of Programming/Programming/Programming.md"
               }
             }
           }
@@ -180,8 +182,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "fa74ba3c08db46d9",
+  "active": "ee9eb7dc3513a44e",
   "lastOpenFiles": [
+    "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/inheritance diagrams.md",
     "1. Fundamentals of Programming/Programming paradigms/class diagrams.md",
     "1. Fundamentals of Programming/Programming paradigms/UML diagram.png",
@@ -190,7 +193,6 @@
     "1. Fundamentals of Programming/Programming paradigms/Association.md",
     "1. Fundamentals of Programming/Programming paradigms/Aggregation.md",
     "1. Fundamentals of Programming/Programming paradigms/Inheritance.md",
-    "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/Programming paradigms.md",
     "1. Fundamentals of Programming/Programming paradigms/procedural programming.md",
     "1. Fundamentals of Programming/Programming paradigms/object-oriented programming.md",
