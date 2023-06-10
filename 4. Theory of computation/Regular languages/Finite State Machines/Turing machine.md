@@ -16,7 +16,7 @@ from Alan Turing - interested in computability in 1936
 	- Controller (program) that determines what happens at each cell
 	- ![[read-write tape.png]]
 - The controller
-	- A [[4. Theory of computation/Regular languages/Finite State Machines/finite state machine]] telling the Turing machine what to do next
+	- A [[finite state machine]] telling the Turing machine what to do next
 		- ![[FSM tape.png]]
 		- ![[tape example.png]]
 	- In any one transition can:
@@ -44,11 +44,10 @@ from Alan Turing - interested in computability in 1936
 - Reads from tape:
 	- Definition of a Turing machine T - the program to be run
 	- The input data D
-- Can simulate the behavior of *any* Turing machine
+- Can simulate the behaviour of *any* Turing machine
 - ![[UTM.png]]
 - Formal definition
 	- UTM U is an interpreter that reads the description \<M\> of any Turing machine M and faithfully executes operations on data D precisely as M does
 	- Description \<M\> is written at beginning of tape, followed by D
 - Was used to developed the [[Stored program concept]]
 	- Neumann and co at [Institute for Advanced Study](https://en.wikipedia.org/wiki/Institute_for_Advanced_Study)
-	- 

@@ -35,9 +35,11 @@
             "id": "84da0fc16418fb69",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png"
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
+                "mode": "source",
+                "source": false
               }
             }
           },
@@ -144,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png",
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png",
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -184,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png"
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md"
               }
             }
           }
@@ -204,8 +206,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "fa74ba3c08db46d9",
+  "active": "84da0fc16418fb69",
   "lastOpenFiles": [
+    "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png",
     "4. Theory of computation/Turing Machine",
     "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
     "Course Details/4. Theory of Computation.md",
