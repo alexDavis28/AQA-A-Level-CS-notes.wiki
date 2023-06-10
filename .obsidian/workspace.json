@@ -25,9 +25,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Theory of computation/Turing machine.md",
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
                 "mode": "source",
                 "source": false
+              }
+            }
+          },
+          {
+            "id": "84da0fc16418fb69",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png"
               }
             }
           },
@@ -68,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -134,7 +144,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "4. Theory of computation/Turing machine.md",
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +161,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "4. Theory of computation/Turing machine.md",
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +184,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "4. Theory of computation/Turing machine.md"
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png"
               }
             }
           }
@@ -194,13 +204,14 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "8c86fa74c899aca9",
+  "active": "fa74ba3c08db46d9",
   "lastOpenFiles": [
+    "4. Theory of computation/Turing Machine",
+    "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
     "Course Details/4. Theory of Computation.md",
     "Home.md",
     "_Sidebar.md",
     "1. Fundamentals of Programming/Programming/string handling.md",
-    "4. Theory of computation/Turing machine.md",
     "1. Fundamentals of Programming/Programming/Programming.md",
     "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/inheritance diagrams.md",
@@ -225,7 +236,6 @@
     "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.png",
     "Course Details/1. Fundamentals of Programming.md",
     "Course Details/3. Fundamentals of Algorithms.md",
-    "Course Details/2. Fundamentals of data structures.md",
     "1. Fundamentals of Programming/Programming/relational operations.png",
     "1. Fundamentals of Programming/Programming/string operations.png",
     "1. Fundamentals of Programming/Programming/arithmetic operations.png",
