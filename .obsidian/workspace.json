@@ -13,7 +13,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming/string handling.md",
+                "file": "Course Details/4. Theory of Computation.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "8c86fa74c899aca9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4. Theory of computation/Turing machine.md",
                 "mode": "source",
                 "source": false
               }
@@ -49,14 +61,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming/Programming.md",
+                "file": "Course Details/4. Theory of Computation.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -122,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming/Programming.md",
+                "file": "4. Theory of computation/Turing machine.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming/Programming.md",
+                "file": "4. Theory of computation/Turing machine.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming/Programming.md"
+                "file": "4. Theory of computation/Turing machine.md"
               }
             }
           }
@@ -182,8 +194,14 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "ee9eb7dc3513a44e",
+  "active": "8c86fa74c899aca9",
   "lastOpenFiles": [
+    "Course Details/4. Theory of Computation.md",
+    "Home.md",
+    "_Sidebar.md",
+    "1. Fundamentals of Programming/Programming/string handling.md",
+    "4. Theory of computation/Turing machine.md",
+    "1. Fundamentals of Programming/Programming/Programming.md",
     "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/inheritance diagrams.md",
     "1. Fundamentals of Programming/Programming paradigms/class diagrams.md",
@@ -208,11 +226,6 @@
     "Course Details/1. Fundamentals of Programming.md",
     "Course Details/3. Fundamentals of Algorithms.md",
     "Course Details/2. Fundamentals of data structures.md",
-    "7. Fundamentals of Computer Organisation and Architecture/main memory.md",
-    "RAM.md",
-    "1. Fundamentals of Programming/Programming/data type.md",
-    "1. Fundamentals of Programming/Programming/arguments.md",
-    "1. Fundamentals of Programming/Programming/iteration.md",
     "1. Fundamentals of Programming/Programming/relational operations.png",
     "1. Fundamentals of Programming/Programming/string operations.png",
     "1. Fundamentals of Programming/Programming/arithmetic operations.png",
