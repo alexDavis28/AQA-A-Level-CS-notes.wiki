@@ -25,7 +25,7 @@
 #### types
 - [[acceptors]]
 - [[mealy machines]]
-- 
+
 
 
 ### recognising language

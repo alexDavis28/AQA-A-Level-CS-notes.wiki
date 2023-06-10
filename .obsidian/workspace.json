@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
                 "mode": "source",
                 "source": false
               }
@@ -146,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -163,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md"
+                "file": "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md"
               }
             }
           }
@@ -208,9 +208,9 @@
   },
   "active": "84da0fc16418fb69",
   "lastOpenFiles": [
+    "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
     "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png",
     "4. Theory of computation/Turing Machine",
-    "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
     "Course Details/4. Theory of Computation.md",
     "Home.md",
     "_Sidebar.md",
@@ -243,7 +243,6 @@
     "1. Fundamentals of Programming/Programming/string operations.png",
     "1. Fundamentals of Programming/Programming/arithmetic operations.png",
     "2. Fundamentals of data structures/adjacency list.png",
-    "2. Fundamentals of data structures/scalar multiplication.png",
-    "2. Fundamentals of data structures/convex combination example.png"
+    "2. Fundamentals of data structures/scalar multiplication.png"
   ]
 }
