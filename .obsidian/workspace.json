@@ -37,7 +37,31 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
+                "file": "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "97ee49a34aae339f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1. Fundamentals of Programming/Programming paradigms/UML - association diagrams.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "38ea89f0974ded25",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
                 "mode": "source",
                 "source": false
               }
@@ -80,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -146,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
+                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -163,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
+                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md"
+                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md"
               }
             }
           }
@@ -206,43 +230,44 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "84da0fc16418fb69",
+  "active": "38ea89f0974ded25",
   "lastOpenFiles": [
+    "5. Fundamentals of Data Representation/Number Systems/Sets.md",
+    "4. Theory of computation/Abstraction and automation/procedural abstraction.md",
     "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/state.md",
     "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png",
-    "4. Theory of computation/Turing Machine",
-    "Course Details/4. Theory of Computation.md",
-    "Home.md",
-    "_Sidebar.md",
-    "1. Fundamentals of Programming/Programming/string handling.md",
-    "1. Fundamentals of Programming/Programming/Programming.md",
-    "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
-    "1. Fundamentals of Programming/Programming paradigms/inheritance diagrams.md",
-    "1. Fundamentals of Programming/Programming paradigms/class diagrams.md",
-    "1. Fundamentals of Programming/Programming paradigms/UML diagram.png",
-    "1. Fundamentals of Programming/Programming paradigms/UML - association diagrams.md",
-    "1. Fundamentals of Programming/Programming paradigms/Composition.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/mealy machines.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/FSM tape.png",
+    "4. Theory of computation/Regular languages/Finite State Machines/acceptors.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/UTM.png",
     "1. Fundamentals of Programming/Programming paradigms/Association.md",
     "1. Fundamentals of Programming/Programming paradigms/Aggregation.md",
-    "1. Fundamentals of Programming/Programming paradigms/Inheritance.md",
-    "1. Fundamentals of Programming/Programming paradigms/Programming paradigms.md",
+    "1. Fundamentals of Programming/Programming/call stack.md",
+    "2. Fundamentals of data structures/stack.md",
+    "2. Fundamentals of data structures/queue.md",
+    "2. Fundamentals of data structures/priority queue.md",
+    "2. Fundamentals of data structures/circular queue.md",
+    "2. Fundamentals of data structures/linear queue.md",
+    "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
+    "2. Fundamentals of data structures/data structure.md",
+    "2. Fundamentals of data structures/abstract data structure.md",
     "1. Fundamentals of Programming/Programming paradigms/procedural programming.md",
-    "1. Fundamentals of Programming/Programming paradigms/object-oriented programming.md",
     "1. Fundamentals of Programming/Programming paradigms/Polymorphism.md",
-    "1. Fundamentals of Programming/Programming paradigms/Overriding.md",
+    "1. Fundamentals of Programming/Programming paradigms/overriding.md",
     "1. Fundamentals of Programming/Programming paradigms/objects.md",
+    "1. Fundamentals of Programming/Programming paradigms/object-oriented programming.md",
+    "abstract class.md",
+    "1. Fundamentals of Programming/Programming paradigms/Inheritance.md",
     "1. Fundamentals of Programming/Programming paradigms/Encapsulation.md",
-    "1. Fundamentals of Programming/Programming paradigms/class.md",
     "1. Fundamentals of Programming/Programming paradigms/Assosciation diagram.png",
-    "1. Fundamentals of Programming/Programming paradigms/access levels.md",
-    "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.md",
+    "1. Fundamentals of Programming/Programming paradigms/UML diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.png",
-    "Course Details/1. Fundamentals of Programming.md",
-    "Course Details/3. Fundamentals of Algorithms.md",
-    "1. Fundamentals of Programming/Programming/relational operations.png",
-    "1. Fundamentals of Programming/Programming/string operations.png",
     "1. Fundamentals of Programming/Programming/arithmetic operations.png",
-    "2. Fundamentals of data structures/adjacency list.png",
-    "2. Fundamentals of data structures/scalar multiplication.png"
+    "4. Theory of computation/Turing Machine",
+    "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
+    "1. Fundamentals of Programming/Programming/relational operations.png",
+    "1. Fundamentals of Programming/Programming/string operations.png"
   ]
 }

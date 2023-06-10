@@ -1,9 +1,9 @@
-Uses [[objects]]
+In the object-oriented paradigm, the problem is divided into smaller parts called [[objects]], and systems are built around objects. Objects are representations of things that exist in the real world that we wish to model in a computer system. Objects do not share data.
 
 - [[Encapsulation]]
 - [[Inheritance]]
 - [[Polymorphism]]
-- [[Overriding]]
+- [[overriding]]
 - [[Association]]
 
 #### Advantages

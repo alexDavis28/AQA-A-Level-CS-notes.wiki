@@ -1,6 +1,7 @@
 ---
 aliases: data type
 ---
+A kind of data value defined by the set of values it can take and the operations that can be performed on it
 The different types of values that [[variables]] can store and the operations that can be performed on it
 
 data type | description

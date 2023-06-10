@@ -1,4 +1,4 @@
-An unordered collection of unique items of data
+An unordered collection of unique values
 
 types of set:
 [[countable sets]]

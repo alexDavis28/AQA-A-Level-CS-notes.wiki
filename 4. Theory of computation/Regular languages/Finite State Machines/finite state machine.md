@@ -16,7 +16,7 @@
 - control systems
 - compilers and network protocols
 	- ie: state of [[TCP]] connection
-- definiton of language
+- definition of language
 - [[parity bits]] checking
 	- ![[parity bit checker.png]]
 		- Checks for even number of 1s

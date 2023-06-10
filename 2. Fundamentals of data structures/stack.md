@@ -8,7 +8,11 @@ The top item can be "popped" to remove it or "peeked" to return its value withou
 ### Operations
 - Push
 - Pop
-- Pop
 - Peek
 - IsFull
 - IsEmpty
+
+### Uses of a stack
+- Balancing brackets
+- [[reverse polish notation]]
+- [[call stack]]
