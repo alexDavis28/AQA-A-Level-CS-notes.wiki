@@ -4,5 +4,5 @@
 [[4. Theory of Computation]]
 [[5. Fundamentals of Data Representation]]
 [[6. Fundamentals of Computer Systems]]
-[[7. Fundamentals of Computer Organisation & Architecture]]
+[[7. Fundamentals of Computer Organisation and Architecture]]
 [[9. Fundamentals of Communication and Networking]]
