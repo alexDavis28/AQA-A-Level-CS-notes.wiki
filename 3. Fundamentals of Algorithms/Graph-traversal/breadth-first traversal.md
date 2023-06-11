@@ -1,6 +1,6 @@
 Uses a [[queue]] to store vertices to visit
 Works on any connected [[graph]]
-Useful for determining the shortest path on an [[unweighted graph]]
+Useful for determining the shortest path on an unweighted [[graph]]
 
 ### Process
 Mark all vertices as unvisited

@@ -61,9 +61,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "directed graph.md",
+                "file": "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
                 "mode": "source",
                 "source": false
+              }
+            }
+          },
+          {
+            "id": "da5b430d113e051a",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "2. Fundamentals of data structures/weighted matrix.png"
               }
             }
           },
@@ -170,7 +180,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "directed graph.md",
+                "file": "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,7 +197,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "directed graph.md",
+                "file": "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +220,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "directed graph.md"
+                "file": "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md"
               }
             }
           }
@@ -232,10 +242,19 @@
   },
   "active": "38ea89f0974ded25",
   "lastOpenFiles": [
+    "3. Fundamentals of Algorithms/Graph-traversal/Graph-Traversal.md",
+    "3. Fundamentals of Algorithms/Graph-traversal/depth-first traversal.md",
+    "2. Fundamentals of data structures/hash table.md",
+    "2. Fundamentals of data structures/hashing algorithm.md",
+    "2. Fundamentals of data structures/rooted tree.md",
+    "2. Fundamentals of data structures/tree.md",
+    "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
     "2. Fundamentals of data structures/graph.md",
+    "2. Fundamentals of data structures/adjacency list.md",
+    "2. Fundamentals of data structures/adjacency matrix.md",
+    "2. Fundamentals of data structures/weighted matrix.png",
     "directed graph.md",
     "2. Fundamentals of data structures/weighted graph.md",
-    "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
     "5. Fundamentals of Data Representation/Number Systems/Sets.md",
     "4. Theory of computation/Abstraction and automation/procedural abstraction.md",
     "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
@@ -253,21 +272,12 @@
     "2. Fundamentals of data structures/queue.md",
     "2. Fundamentals of data structures/priority queue.md",
     "2. Fundamentals of data structures/circular queue.md",
-    "2. Fundamentals of data structures/linear queue.md",
-    "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
-    "2. Fundamentals of data structures/data structure.md",
-    "2. Fundamentals of data structures/abstract data structure.md",
-    "1. Fundamentals of Programming/Programming paradigms/procedural programming.md",
-    "1. Fundamentals of Programming/Programming paradigms/Polymorphism.md",
-    "1. Fundamentals of Programming/Programming paradigms/overriding.md",
-    "1. Fundamentals of Programming/Programming paradigms/objects.md",
     "1. Fundamentals of Programming/Programming paradigms/Assosciation diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/UML diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.png",
     "1. Fundamentals of Programming/Programming/arithmetic operations.png",
     "4. Theory of computation/Turing Machine",
     "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
-    "1. Fundamentals of Programming/Programming/relational operations.png",
-    "1. Fundamentals of Programming/Programming/string operations.png"
+    "1. Fundamentals of Programming/Programming/relational operations.png"
   ]
 }
