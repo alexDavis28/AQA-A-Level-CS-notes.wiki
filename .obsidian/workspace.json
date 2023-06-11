@@ -61,8 +61,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Fundamentals of Algorithms/Reverse Polish Notation/reverse polish notation.md",
-                "mode": "source",
+                "file": "4. Theory of computation/Set theory/finite sets.md",
+                "mode": "preview",
                 "source": false
               }
             }
@@ -190,7 +190,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3. Fundamentals of Algorithms/Reverse Polish Notation/reverse polish notation.md",
+                "file": "4. Theory of computation/Set theory/finite sets.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -207,7 +207,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "3. Fundamentals of Algorithms/Reverse Polish Notation/reverse polish notation.md",
+                "file": "4. Theory of computation/Set theory/finite sets.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -230,7 +230,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "3. Fundamentals of Algorithms/Reverse Polish Notation/reverse polish notation.md"
+                "file": "4. Theory of computation/Set theory/finite sets.md"
               }
             }
           }
@@ -238,7 +238,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -252,42 +253,43 @@
   },
   "active": "38ea89f0974ded25",
   "lastOpenFiles": [
-    "3. Fundamentals of Algorithms/Tree-traversal/tree-traversal.md",
-    "3. Fundamentals of Algorithms/Tree-traversal/pre-order diagram.png",
-    "3. Fundamentals of Algorithms/Graph-traversal/depth-first traversal.md",
-    "3. Fundamentals of Algorithms/Graph-traversal/Graph-Traversal.md",
+    "4. Theory of computation/Set theory/compact set representation.md",
+    "4. Theory of computation/Set theory/cardinality.md",
+    "4. Theory of computation/Set theory/countable sets.md",
+    "4. Theory of computation/Set theory/compsetrep.png",
+    "4. Theory of computation/Regular languages/Finite State Machines/FSM tape.png",
+    "4. Theory of computation/Set theory/set operations.md",
+    "4. Theory of computation/Set theory/set comprehension.md",
+    "3. Fundamentals of Algorithms/Optimisation Algortithms/Dijkstra's Algorithm.md",
+    "4. Theory of computation/Set theory",
+    "4. Theory of computation/Regular languages/Finite State Machines/mealy machines.md",
+    "7. Fundamentals of Computer Organisation and Architecture/optical disks.md",
+    "3. Fundamentals of Algorithms/Sorting Algorithms/bubble sort.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/bitwise not machine.png",
+    "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
+    "4. Theory of computation/Abstraction and automation/automation.md",
+    "4. Theory of computation/Abstraction and automation/Abstraction and Automation.md",
+    "1. Fundamentals of Programming/Programming paradigms/Composition.md",
+    "4. Theory of computation/Abstraction and automation/decomposition.md",
+    "4. Theory of computation/Abstraction and automation/problem abstraction.md",
+    "4. Theory of computation/Abstraction and automation/functional abstraction.md",
+    "4. Theory of computation/Abstraction and automation/problem composition.md",
+    "4. Theory of computation/Abstraction and automation/information hiding.md",
+    "4. Theory of computation/Abstraction and automation/abstraction by generalisation.md",
+    "4. Theory of computation/Abstraction and automation/abstraction.md",
+    "4. Theory of computation/Abstraction and automation/representational abstraction.md",
+    "3. Fundamentals of Algorithms/Searching Algorithms/binary search.md",
+    "3. Fundamentals of Algorithms/Sorting Algorithms/merge sort.md",
+    "3. Fundamentals of Algorithms/Searching Algorithms/binary search tree.md",
     "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
-    "2. Fundamentals of data structures/vector.md",
+    "3. Fundamentals of Algorithms/Reverse Polish Notation/rpn conversion.png",
+    "3. Fundamentals of Algorithms/Reverse Polish Notation/rpn diagramm.png",
+    "3. Fundamentals of Algorithms/Reverse Polish Notation/reverse polish notation.md",
+    "3. Fundamentals of Algorithms/Tree-traversal/pre-order diagram.png",
     "2. Fundamentals of data structures/vector representation.png",
     "2. Fundamentals of data structures/vector addition.png",
-    "dictionary compression.md",
-    "2. Fundamentals of data structures/hash table.md",
-    "2. Fundamentals of data structures/hashing algorithm.md",
-    "2. Fundamentals of data structures/rooted tree.md",
-    "2. Fundamentals of data structures/tree.md",
-    "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
-    "2. Fundamentals of data structures/graph.md",
-    "2. Fundamentals of data structures/adjacency list.md",
-    "2. Fundamentals of data structures/adjacency matrix.md",
     "2. Fundamentals of data structures/weighted matrix.png",
-    "directed graph.md",
-    "2. Fundamentals of data structures/weighted graph.md",
-    "5. Fundamentals of Data Representation/Number Systems/Sets.md",
-    "4. Theory of computation/Abstraction and automation/procedural abstraction.md",
-    "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
-    "4. Theory of computation/Regular languages/Finite State Machines/state.md",
     "4. Theory of computation/Regular languages/Finite State Machines/read-write tape.png",
-    "4. Theory of computation/Regular languages/Finite State Machines/mealy machines.md",
-    "4. Theory of computation/Regular languages/Finite State Machines/FSM tape.png",
-    "4. Theory of computation/Regular languages/Finite State Machines/acceptors.md",
-    "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
-    "4. Theory of computation/Regular languages/Finite State Machines/UTM.png",
-    "1. Fundamentals of Programming/Programming paradigms/Association.md",
-    "1. Fundamentals of Programming/Programming paradigms/Aggregation.md",
-    "1. Fundamentals of Programming/Programming/call stack.md",
-    "1. Fundamentals of Programming/Programming paradigms/Assosciation diagram.png",
-    "1. Fundamentals of Programming/Programming paradigms/UML diagram.png",
-    "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.png",
     "4. Theory of computation/Turing Machine"
   ]
 }
