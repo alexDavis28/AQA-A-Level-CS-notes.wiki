@@ -34,3 +34,9 @@ For the vectors a and b, the convex combination is some expression:
 Gives a single dumber from multiple vectors that can be used to find the angle between 2 vectors
 Find the products of every component in each dimension and sum the results
 ![[dot product.png]]
+
+##### Cosine angle formula
+Used to find angle between two vectors
+Divide dot product of a and b by product of their magnitudes (pythagoras)
+
+$cos x = \frac{a∙b}{|a|∙|b|}$

@@ -61,9 +61,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dictionary compression.md",
+                "file": "3. Fundamentals of Algorithms/Reverse Polish Notation/reverse polish notation.md",
                 "mode": "source",
                 "source": false
+              }
+            }
+          },
+          {
+            "id": "19a174b7167e1127",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "2. Fundamentals of data structures/vector representation.png"
               }
             }
           },
@@ -180,7 +190,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dictionary compression.md",
+                "file": "3. Fundamentals of Algorithms/Reverse Polish Notation/reverse polish notation.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -197,7 +207,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dictionary compression.md",
+                "file": "3. Fundamentals of Algorithms/Reverse Polish Notation/reverse polish notation.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -220,7 +230,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dictionary compression.md"
+                "file": "3. Fundamentals of Algorithms/Reverse Polish Notation/reverse polish notation.md"
               }
             }
           }
@@ -242,10 +252,15 @@
   },
   "active": "38ea89f0974ded25",
   "lastOpenFiles": [
-    "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
-    "dictionary compression.md",
-    "3. Fundamentals of Algorithms/Graph-traversal/Graph-Traversal.md",
+    "3. Fundamentals of Algorithms/Tree-traversal/tree-traversal.md",
+    "3. Fundamentals of Algorithms/Tree-traversal/pre-order diagram.png",
     "3. Fundamentals of Algorithms/Graph-traversal/depth-first traversal.md",
+    "3. Fundamentals of Algorithms/Graph-traversal/Graph-Traversal.md",
+    "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
+    "2. Fundamentals of data structures/vector.md",
+    "2. Fundamentals of data structures/vector representation.png",
+    "2. Fundamentals of data structures/vector addition.png",
+    "dictionary compression.md",
     "2. Fundamentals of data structures/hash table.md",
     "2. Fundamentals of data structures/hashing algorithm.md",
     "2. Fundamentals of data structures/rooted tree.md",
@@ -270,14 +285,9 @@
     "1. Fundamentals of Programming/Programming paradigms/Association.md",
     "1. Fundamentals of Programming/Programming paradigms/Aggregation.md",
     "1. Fundamentals of Programming/Programming/call stack.md",
-    "2. Fundamentals of data structures/stack.md",
-    "2. Fundamentals of data structures/queue.md",
     "1. Fundamentals of Programming/Programming paradigms/Assosciation diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/UML diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.png",
-    "1. Fundamentals of Programming/Programming/arithmetic operations.png",
-    "4. Theory of computation/Turing Machine",
-    "1. Fundamentals of Programming/Programming paradigms/inheritance diagram.png",
-    "1. Fundamentals of Programming/Programming/relational operations.png"
+    "4. Theory of computation/Turing Machine"
   ]
 }
