@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
+                "file": "directed graph.md",
                 "mode": "source",
                 "source": false
               }
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
+                "file": "directed graph.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
+                "file": "directed graph.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md"
+                "file": "directed graph.md"
               }
             }
           }
@@ -232,6 +232,10 @@
   },
   "active": "38ea89f0974ded25",
   "lastOpenFiles": [
+    "2. Fundamentals of data structures/graph.md",
+    "directed graph.md",
+    "2. Fundamentals of data structures/weighted graph.md",
+    "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
     "5. Fundamentals of Data Representation/Number Systems/Sets.md",
     "4. Theory of computation/Abstraction and automation/procedural abstraction.md",
     "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
@@ -257,10 +261,6 @@
     "1. Fundamentals of Programming/Programming paradigms/Polymorphism.md",
     "1. Fundamentals of Programming/Programming paradigms/overriding.md",
     "1. Fundamentals of Programming/Programming paradigms/objects.md",
-    "1. Fundamentals of Programming/Programming paradigms/object-oriented programming.md",
-    "abstract class.md",
-    "1. Fundamentals of Programming/Programming paradigms/Inheritance.md",
-    "1. Fundamentals of Programming/Programming paradigms/Encapsulation.md",
     "1. Fundamentals of Programming/Programming paradigms/Assosciation diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/UML diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.png",
