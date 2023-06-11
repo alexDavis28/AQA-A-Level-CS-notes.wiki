@@ -9,5 +9,5 @@
 
 ## Flashcards
 
-[Paper 1](https://quizlet.com/gb/809318246/aqa-a-level-computer-science-paper-1-flash-cards/)
+[Paper 1](https://quizlet.com/_dduhye?x=1jqt&i=4d9y09)
 
