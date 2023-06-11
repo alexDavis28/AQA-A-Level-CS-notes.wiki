@@ -6,3 +6,8 @@
 - [[6.-Fundamentals of Computer Systems]]
 - [[7.-Fundamentals of Computer Organisation and Architecture]]
 - [[9.-Fundamentals of Communication and Networking]]
+
+### Flashcards
+
+[Paper 1](https://quizlet.com/gb/809318246/aqa-a-level-computer-science-paper-1-flash-cards/)
+
