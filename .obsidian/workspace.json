@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming/string handling.md",
+                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
                 "mode": "source",
                 "source": false
               }
@@ -190,7 +190,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming/string handling.md",
+                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -207,7 +207,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming/string handling.md",
+                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -230,7 +230,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1. Fundamentals of Programming/Programming/string handling.md"
+                "file": "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md"
               }
             }
           }
@@ -252,36 +252,36 @@
   },
   "active": "38ea89f0974ded25",
   "lastOpenFiles": [
-    "1. Fundamentals of Programming/Programming/data types.md",
-    "1. Fundamentals of Programming/Programming/string handling.md",
-    "Home.md",
-    "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
-    "4. Theory of computation/Set theory/compsetrep.png",
-    "4. Theory of computation/Set theory/compact set representation.md",
-    "4. Theory of computation/Set theory/cardinality.md",
-    "4. Theory of computation/Classification of algorithms/Classification of Algorithms.md",
-    "1. Fundamentals of Programming/Programming/subroutine.md",
-    "1. Fundamentals of Programming/Programming/arithmetic operations.png",
-    "1. Fundamentals of Programming/Programming/arithmetic operations.md",
-    "1. Fundamentals of Programming/Programming/procedures.md",
-    "1. Fundamentals of Programming/Programming/functions.md",
     "4. Theory of computation/Abstraction and automation/abstraction by generalisation.md",
-    "4. Theory of computation/Context-free languages/syntax diagrams.md",
+    "4. Theory of computation/Abstraction and automation/representational abstraction.md",
     "4. Theory of computation/Context-free languages/backus-naur form.md",
-    "1. Fundamentals of Programming/Programming paradigms/object-oriented programming.md",
-    "4. Theory of computation/Context-free languages/context-free grammar.md",
-    "4. Theory of computation/Context-free languages/Context-free languages.md",
-    "4. Theory of computation/Regular languages/Finite State Machines/state transition table.md",
-    "4. Theory of computation/Regular languages/Finite State Machines/state transition diagram.md",
-    "4. Theory of computation/Regular languages/Finite State Machines/state.md",
     "4. Theory of computation/Regular languages/Regular expressions/regular expressions.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/finite state machine.md",
+    "4. Theory of computation/Set theory/Regular Languages.md",
     "4. Theory of computation/Set theory/regular language.md",
-    "4. Theory of computation/Regular languages/Regular expressions/regex FSM diagram.png",
-    "1. Fundamentals of Programming/Programming/call stack.md",
-    "1. Fundamentals of Programming/Programming/Programming.md",
-    "1. Fundamentals of Programming/Programming/boolean operations.md",
-    "1. Fundamentals of Programming/Programming/exception handling.md",
     "4. Theory of computation/Set theory/set comp.png",
+    "4. Theory of computation/Set theory/non-countable infinite sets.md",
+    "4. Theory of computation/Set theory/membership.md",
+    "4. Theory of computation/Set theory/infinite sets.md",
+    "4. Theory of computation/Set theory/finite sets.md",
+    "4. Theory of computation/Set theory/countably infinite sets.md",
+    "4. Theory of computation/Set theory/set comprehension.md",
+    "4. Theory of computation/Set theory/set operations.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/mealy machines.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/acceptors.md",
+    "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
+    "4. Theory of computation/Context-free languages/Context-free languages.md",
+    "4. Theory of computation/Abstraction and automation/automation.md",
+    "4. Theory of computation/Abstraction and automation/Abstraction and Automation.md",
+    "4. Theory of computation/Abstraction and automation/abstraction.md",
+    "4. Theory of computation/Abstraction and automation/problem composition.md",
+    "4. Theory of computation/Abstraction and automation/data abstraction.md",
+    "4. Theory of computation/Abstraction and automation/decomposition.md",
+    "2. Fundamentals of data structures/vector.md",
+    "2. Fundamentals of data structures/hash table.md",
+    "4. Theory of computation/Set theory/compsetrep.png",
+    "1. Fundamentals of Programming/Programming/arithmetic operations.png",
+    "4. Theory of computation/Regular languages/Regular expressions/regex FSM diagram.png",
     "4. Theory of computation/Regular languages/Finite State Machines/FSM tape.png",
     "4. Theory of computation/Set theory",
     "4. Theory of computation/Regular languages/Finite State Machines/bitwise not machine.png",
