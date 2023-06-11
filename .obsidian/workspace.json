@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "1. Fundamentals of Programming/Programming/string handling.md",
                 "mode": "source",
                 "source": false
               }
@@ -190,7 +190,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "1. Fundamentals of Programming/Programming/string handling.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -207,7 +207,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "1. Fundamentals of Programming/Programming/string handling.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -230,7 +230,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "1. Fundamentals of Programming/Programming/string handling.md"
               }
             }
           }
@@ -252,6 +252,9 @@
   },
   "active": "38ea89f0974ded25",
   "lastOpenFiles": [
+    "1. Fundamentals of Programming/Programming/data types.md",
+    "1. Fundamentals of Programming/Programming/string handling.md",
+    "Home.md",
     "4. Theory of computation/Regular languages/Finite State Machines/Turing machine.md",
     "4. Theory of computation/Set theory/compsetrep.png",
     "4. Theory of computation/Set theory/compact set representation.md",
@@ -278,8 +281,6 @@
     "1. Fundamentals of Programming/Programming/Programming.md",
     "1. Fundamentals of Programming/Programming/boolean operations.md",
     "1. Fundamentals of Programming/Programming/exception handling.md",
-    "1. Fundamentals of Programming/Programming/constants.md",
-    "1. Fundamentals of Programming/Programming/arguments.md",
     "4. Theory of computation/Set theory/set comp.png",
     "4. Theory of computation/Regular languages/Finite State Machines/FSM tape.png",
     "4. Theory of computation/Set theory",
