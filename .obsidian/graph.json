@@ -1,22 +1,86 @@
 {
   "collapse-filter": false,
-  "search": "storage",
+  "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": false,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "path:\"1. Fundamentals of Programming\"",
+      "color": {
+        "a": 1,
+        "rgb": 16747146
+      }
+    },
+    {
+      "query": "path:\"2. Fundamentals of data structures\"",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    },
+    {
+      "query": "path:\"3. Fundamentals of Algorithms\"",
+      "color": {
+        "a": 1,
+        "rgb": 11657298
+      }
+    },
+    {
+      "query": "path:\"4. Theory of computation\"",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
+    },
+    {
+      "query": "path:\"5. Fundamentals of Data Representation\"",
+      "color": {
+        "a": 1,
+        "rgb": 5431473
+      }
+    },
+    {
+      "query": "path:\"6. Fundamentals of Computer systems\"",
+      "color": {
+        "a": 1,
+        "rgb": 5419488
+      }
+    },
+    {
+      "query": "path:\"7. Fundamentals of Computer Organisation and Architecture\"",
+      "color": {
+        "a": 1,
+        "rgb": 5395168
+      }
+    },
+    {
+      "query": "path:\"9. Fundamentals of Communication and Networking\"",
+      "color": {
+        "a": 1,
+        "rgb": 11621088
+      }
+    },
+    {
+      "query": "path:\"Course Details\"",
+      "color": {
+        "a": 1,
+        "rgb": 0
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
+  "collapse-forces": false,
+  "centerStrength": 0,
+  "repelStrength": 9.89583333333333,
   "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.7132754626224451,
+  "linkDistance": 106,
+  "scale": 0.18462326225858364,
   "close": false
 }

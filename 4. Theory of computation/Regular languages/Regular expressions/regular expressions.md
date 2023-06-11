@@ -1,5 +1,5 @@
 - specifies in rules the valid strings of a language
-- can be represented with [[4. Theory of computation/Regular languages/Finite State Machines/finite state machine]] and vice versa
+- can be represented with [[finite state machine]] and vice versa
 	- ![[regex FSM diagram.png]]
 
 ### Uses:
