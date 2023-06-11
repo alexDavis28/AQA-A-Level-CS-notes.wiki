@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
+                "file": "dictionary compression.md",
                 "mode": "source",
                 "source": false
               }
@@ -180,7 +180,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
+                "file": "dictionary compression.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -197,7 +197,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
+                "file": "dictionary compression.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -220,7 +220,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md"
+                "file": "dictionary compression.md"
               }
             }
           }
@@ -242,6 +242,8 @@
   },
   "active": "38ea89f0974ded25",
   "lastOpenFiles": [
+    "3. Fundamentals of Algorithms/Graph-traversal/breadth-first traversal.md",
+    "dictionary compression.md",
     "3. Fundamentals of Algorithms/Graph-traversal/Graph-Traversal.md",
     "3. Fundamentals of Algorithms/Graph-traversal/depth-first traversal.md",
     "2. Fundamentals of data structures/hash table.md",
@@ -270,8 +272,6 @@
     "1. Fundamentals of Programming/Programming/call stack.md",
     "2. Fundamentals of data structures/stack.md",
     "2. Fundamentals of data structures/queue.md",
-    "2. Fundamentals of data structures/priority queue.md",
-    "2. Fundamentals of data structures/circular queue.md",
     "1. Fundamentals of Programming/Programming paradigms/Assosciation diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/UML diagram.png",
     "1. Fundamentals of Programming/Programming paradigms/hierarchy chart.png",
